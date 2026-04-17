@@ -1,0 +1,341 @@
+{
+  "loocv_results": [
+    {
+      "season": 2000,
+      "champion": "LAL",
+      "win_rank": 1,
+      "coh_rank": 2,
+      "combined_rank": 1,
+      "combined_prob": 0.984,
+      "n_teams": 15
+    },
+    {
+      "season": 2001,
+      "champion": "LAL",
+      "win_rank": 2,
+      "coh_rank": 4,
+      "combined_rank": 2,
+      "combined_prob": 0.795,
+      "n_teams": 15
+    },
+    {
+      "season": 2002,
+      "champion": "LAL",
+      "win_rank": 2,
+      "coh_rank": 2,
+      "combined_rank": 2,
+      "combined_prob": 0.827,
+      "n_teams": 13
+    },
+    {
+      "season": 2003,
+      "champion": "SAS",
+      "win_rank": 1,
+      "coh_rank": 7,
+      "combined_rank": 3,
+      "combined_prob": 0.821,
+      "n_teams": 14
+    },
+    {
+      "season": 2004,
+      "champion": "DET",
+      "win_rank": 6,
+      "coh_rank": 10,
+      "combined_rank": 7,
+      "combined_prob": 0.208,
+      "n_teams": 12
+    },
+    {
+      "season": 2005,
+      "champion": "SAS",
+      "win_rank": 2,
+      "coh_rank": 5,
+      "combined_rank": 3,
+      "combined_prob": 0.702,
+      "n_teams": 14
+    },
+    {
+      "season": 2006,
+      "champion": "MIA",
+      "win_rank": 5,
+      "coh_rank": 5,
+      "combined_rank": 4,
+      "combined_prob": 0.261,
+      "n_teams": 15
+    },
+    {
+      "season": 2007,
+      "champion": "SAS",
+      "win_rank": 3,
+      "coh_rank": 1,
+      "combined_rank": 2,
+      "combined_prob": 0.692,
+      "n_teams": 14
+    },
+    {
+      "season": 2008,
+      "champion": "BOS",
+      "win_rank": 1,
+      "coh_rank": 3,
+      "combined_rank": 1,
+      "combined_prob": 0.971,
+      "n_teams": 14
+    },
+    {
+      "season": 2009,
+      "champion": "LAL",
+      "win_rank": 2,
+      "coh_rank": 5,
+      "combined_rank": 2,
+      "combined_prob": 0.954,
+      "n_teams": 15
+    },
+    {
+      "season": 2010,
+      "champion": "LAL",
+      "win_rank": 2,
+      "coh_rank": 1,
+      "combined_rank": 2,
+      "combined_prob": 0.78,
+      "n_teams": 15
+    },
+    {
+      "season": 2011,
+      "champion": "DAL",
+      "win_rank": 4,
+      "coh_rank": 5,
+      "combined_rank": 4,
+      "combined_prob": 0.673,
+      "n_teams": 15
+    },
+    {
+      "season": 2012,
+      "champion": "MIA",
+      "win_rank": 4,
+      "coh_rank": 5,
+      "combined_rank": 3,
+      "combined_prob": 0.656,
+      "n_teams": 16
+    },
+    {
+      "season": 2013,
+      "champion": "MIA",
+      "win_rank": 1,
+      "coh_rank": 2,
+      "combined_rank": 1,
+      "combined_prob": 0.967,
+      "n_teams": 16
+    },
+    {
+      "season": 2014,
+      "champion": "SAS",
+      "win_rank": 1,
+      "coh_rank": 8,
+      "combined_rank": 1,
+      "combined_prob": 0.822,
+      "n_teams": 16
+    },
+    {
+      "season": 2015,
+      "champion": "GSW",
+      "win_rank": 1,
+      "coh_rank": 6,
+      "combined_rank": 1,
+      "combined_prob": 0.946,
+      "n_teams": 16
+    },
+    {
+      "season": 2016,
+      "champion": "CLE",
+      "win_rank": 3,
+      "coh_rank": 1,
+      "combined_rank": 3,
+      "combined_prob": 0.787,
+      "n_teams": 16
+    },
+    {
+      "season": 2017,
+      "champion": "GSW",
+      "win_rank": 1,
+      "coh_rank": 5,
+      "combined_rank": 1,
+      "combined_prob": 0.945,
+      "n_teams": 16
+    },
+    {
+      "season": 2018,
+      "champion": "GSW",
+      "win_rank": 3,
+      "coh_rank": 2,
+      "combined_rank": 2,
+      "combined_prob": 0.78,
+      "n_teams": 16
+    },
+    {
+      "season": 2019,
+      "champion": "TOR",
+      "win_rank": 2,
+      "coh_rank": 5,
+      "combined_rank": 3,
+      "combined_prob": 0.698,
+      "n_teams": 16
+    },
+    {
+      "season": 2020,
+      "champion": "LAL",
+      "win_rank": 3,
+      "coh_rank": 10,
+      "combined_rank": 3,
+      "combined_prob": 0.715,
+      "n_teams": 16
+    },
+    {
+      "season": 2021,
+      "champion": "MIL",
+      "win_rank": 7,
+      "coh_rank": 4,
+      "combined_rank": 6,
+      "combined_prob": 0.309,
+      "n_teams": 16
+    },
+    {
+      "season": 2022,
+      "champion": "GSW",
+      "win_rank": 3,
+      "coh_rank": 1,
+      "combined_rank": 2,
+      "combined_prob": 0.646,
+      "n_teams": 16
+    },
+    {
+      "season": 2023,
+      "champion": "DEN",
+      "win_rank": 4,
+      "coh_rank": 5,
+      "combined_rank": 4,
+      "combined_prob": 0.425,
+      "n_teams": 16
+    },
+    {
+      "season": 2024,
+      "champion": "BOS",
+      "win_rank": 1,
+      "coh_rank": 4,
+      "combined_rank": 1,
+      "combined_prob": 0.935,
+      "n_teams": 16
+    },
+    {
+      "season": 2025,
+      "champion": "OKC",
+      "win_rank": 1,
+      "coh_rank": 15,
+      "combined_rank": 1,
+      "combined_prob": 0.949,
+      "n_teams": 16
+    }
+  ],
+  "full_model_weights": {
+    "win_pct": 2.3374,
+    "cohesion": 0.6282,
+    "intercept": -1.7924
+  },
+  "predictions_2026": [
+    {
+      "team": "OKC",
+      "win_pct": 0.7805,
+      "cohesion": 0.0173,
+      "prob_champion": 0.1622
+    },
+    {
+      "team": "SAS",
+      "win_pct": 0.7561,
+      "cohesion": 0.0156,
+      "prob_champion": 0.1453
+    },
+    {
+      "team": "BOS",
+      "win_pct": 0.6829,
+      "cohesion": 0.0368,
+      "prob_champion": 0.133
+    },
+    {
+      "team": "DET",
+      "win_pct": 0.7317,
+      "cohesion": 0.0176,
+      "prob_champion": 0.1304
+    },
+    {
+      "team": "DEN",
+      "win_pct": 0.6585,
+      "cohesion": 0.0335,
+      "prob_champion": 0.1015
+    },
+    {
+      "team": "NYK",
+      "win_pct": 0.6463,
+      "cohesion": 0.0275,
+      "prob_champion": 0.0727
+    },
+    {
+      "team": "CLE",
+      "win_pct": 0.6341,
+      "cohesion": 0.0299,
+      "prob_champion": 0.0672
+    },
+    {
+      "team": "HOU",
+      "win_pct": 0.6341,
+      "cohesion": 0.0217,
+      "prob_champion": 0.048
+    },
+    {
+      "team": "LAL",
+      "win_pct": 0.6463,
+      "cohesion": 0.0168,
+      "prob_champion": 0.0471
+    },
+    {
+      "team": "MIN",
+      "win_pct": 0.5976,
+      "cohesion": 0.0261,
+      "prob_champion": 0.0313
+    },
+    {
+      "team": "PHI",
+      "win_pct": 0.5488,
+      "cohesion": 0.0351,
+      "prob_champion": 0.0196
+    },
+    {
+      "team": "TOR",
+      "win_pct": 0.561,
+      "cohesion": 0.0237,
+      "prob_champion": 0.0135
+    },
+    {
+      "team": "ORL",
+      "win_pct": 0.5488,
+      "cohesion": 0.0243,
+      "prob_champion": 0.0109
+    },
+    {
+      "team": "ATL",
+      "win_pct": 0.561,
+      "cohesion": 0.0166,
+      "prob_champion": 0.0091
+    },
+    {
+      "team": "PHX",
+      "win_pct": 0.5488,
+      "cohesion": 0.012,
+      "prob_champion": 0.0054
+    },
+    {
+      "team": "POR",
+      "win_pct": 0.5122,
+      "cohesion": 0.0134,
+      "prob_champion": 0.0027
+    }
+  ]
+}

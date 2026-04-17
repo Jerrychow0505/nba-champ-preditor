@@ -1,0 +1,32 @@
+# Database — rebuild with scripts (see README Getting Started)
+nba_champ.db
+
+# Auto-generated cache files
+standings_cache.json
+player_stats_cache.json
+*_cache.json
+
+# Internal dev notes
+plan.md
+
+# Scratch chart outputs (use charts/ folder instead)
+cohesion_correlation.png
+predict_winpct.png
+predict_winpct_v2.png
+predict_winpct_v3.png
+predict_winpct_v4.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
